@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Require `apple-cf` 0.12 and `doom-fish-utils` 0.5.
+- Require Rust 1.83. `doom-fish-utils` 0.5 takes mutable references in `const` functions, which Rust 1.82 rejects.
 
 ### Fixed
 

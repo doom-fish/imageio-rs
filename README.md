@@ -19,7 +19,7 @@ imageio = "0.12"
 
 - macOS 12.0+
 - Xcode command line tools / a working Swift toolchain
-- Rust 1.82+
+- Rust 1.83+
 
 `kCGImagePropertyHEIFDictionary` needs macOS 13.0. On macOS 12, the HEIF dictionary query returns `None`.
 Programs that link directly to `ffi::kCGImageSourceAllowableTypes` or `ffi::kCGImageSourcePrioritizeQuality` require macOS 27 or later.
