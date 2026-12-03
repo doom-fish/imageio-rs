@@ -247,7 +247,7 @@ impl ImageSource {
         self.limits
     }
 
-    pub fn set_decode_limits(&mut self, limits: DecodeLimits) {
+    pub const fn set_decode_limits(&mut self, limits: DecodeLimits) {
         self.limits = limits;
     }
 
